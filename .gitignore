@@ -1,0 +1,10 @@
+# Vivado can regenerate its working directories from the project and sources.
+.Xil/
+/vivado/*
+!/vivado/sha256.xpr
+*.jou
+*.wdb
+__pycache__/
+*.pyc
+/results/*.log
+!/results/tb_*.log
